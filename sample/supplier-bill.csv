@@ -1,0 +1,6 @@
+supplier,bill_no,bill_date,item,qty,rate,tax_rate
+Northline Traders,NT-4412,2026-07-02,Cotton bedsheet 250x225,40,610.00,0.18
+Northline Traders,NT-4412,2026-07-02,Pillow cover pair,60,145.00,0.18
+Northline Traders,NT-4413,2026-07-09,Bath towel 500gsm,120,210.00,0.18
+Harbour Textiles,HT-1180,2026-07-11,Table runner,75,88.50,0.12
+Harbour Textiles,HT-1180,2026-07-11,,,
