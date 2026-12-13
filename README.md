@@ -38,8 +38,8 @@ Try it with `sample/supplier-bill.csv`, which includes a bill with two tax rates
 
 - The ledger key is supplier, bill number, item and quantity. A supplier who reissues a bill with a corrected quantity will come through as a new line rather than an update, so a reissued bill is worth a look before import.
 - The Tally file uses ledger names as they appear in the bill (`Purchase`, `Input GST 18%`). If the company's Tally has different ledger names, those constants at the top of the file are the only change needed.
-- This is a clean rebuild of a tool that ran on a real distribution business's bills, with invented sample data. The production version ran the same intake-folder idea on a schedule, polling the folder.
+- This is a clean rebuild of a tool that ran on a real distribution business's bills, with invented sample data. The production version ran inside the same intake-folder idea with n8n doing the scheduling.
 
 ## Credit
 
-Built with AI assistants at the owner's direction. The workflow, the fields that matter and the refusal to guess came from the person who used to do the typing.
+Built with AI assistants under my direction. The workflow, the fields that matter and the refusal to guess came from the person who used to do the typing.
